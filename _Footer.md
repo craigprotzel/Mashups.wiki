@@ -26,4 +26,4 @@ https://cowbull2.herokuapp.com/ - Krishna
 
 http://evenstory.herokuapp.com/ - Raluca
 
-https://gender-wage.herokuapp.com/
+https://gender-wage.herokuapp.com/ - Ruta
