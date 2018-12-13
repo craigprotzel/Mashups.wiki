@@ -16,5 +16,7 @@ https://tips-and-secrets.herokuapp.com/ - Fatih
 
 https://emoji-randomchat.herokuapp.com/ - Lama
 
+https://web-dev-game.herokuapp.com/ - Yulia
+
 https://write-your-letter.herokuapp.com/ - Queena
 
