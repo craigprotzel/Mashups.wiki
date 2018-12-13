@@ -25,3 +25,5 @@ https://mashups-final-luize.herokuapp.com/ - Luize
 https://cowbull2.herokuapp.com/ - Krishna
 
 http://evenstory.herokuapp.com/ - Raluca
+
+https://gender-wage.herokuapp.com/
