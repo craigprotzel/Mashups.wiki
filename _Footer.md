@@ -6,3 +6,5 @@ https://borednyuad.herokuapp.com/ - Araz
 
 https://rape-crisis-india.herokuapp.com/ - Ishani
 
+https://nyuad-tour-guide.herokuapp.com/about.html - Alyssa
+
