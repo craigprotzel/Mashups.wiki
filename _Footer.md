@@ -11,3 +11,5 @@ https://nyuad-tour-guide.herokuapp.com/ - Alyssa
 https://beastgoalie.herokuapp.com/ - Nikoloz
 
 https://mashups-y.herokuapp.com/ - Yufei
+
+https://tips-and-secrets.herokuapp.com/ - Fatih
